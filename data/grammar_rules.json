@@ -1,0 +1,94 @@
+{
+  "title": "Grammar Rules & Matrix for 'Be' as Main Verb",
+  "description": "Rules, structural formulas, and agreement matrices for using am, is, are, was, were as main verbs across four sentence forms.",
+  "sentence_types": [
+    {
+      "type_id": 1,
+      "name": "Positive Statement (Affirmative)",
+      "formula": "[Subject] + [Be-verb] + [Complement]",
+      "explanation": "States a fact, condition, identity, or location directly.",
+      "examples": [
+        "I am very rich.",
+        "He is a doctor.",
+        "She is at the hospital.",
+        "They are very kind.",
+        "We are Indians.",
+        "There is a snake in the class.",
+        "Yesterday was scorching hot."
+      ]
+    },
+    {
+      "type_id": 2,
+      "name": "Negative Statement",
+      "formula": "[Subject] + [Be-verb] + not + [Complement]",
+      "explanation": "Denies the statement by inserting 'not' immediately after the be-form. Do NOT add 'do' or 'does'.",
+      "examples": [
+        "He is not a doctor. (He isn't a doctor.)",
+        "She is not at the hospital. (She isn't at the hospital.)",
+        "They are not very kind. (They aren't very kind.)",
+        "I am not very rich. (I'm not very rich.)",
+        "Yesterday was not scorching hot. (Yesterday wasn't scorching hot.)",
+        "My grandparents were not mean. (My grandparents weren't mean.)"
+      ]
+    },
+    {
+      "type_id": 3,
+      "name": "Yes / No Question",
+      "formula": "[Be-verb] + [Subject] + [Complement] + ?",
+      "explanation": "Formed by inverting the order: place the Be-verb at the beginning of the sentence before the subject.",
+      "examples": [
+        "Is he a doctor?",
+        "Is she a fast runner?",
+        "Are you 10 years old?",
+        "Are they Indians?",
+        "Is there a snake in the class?",
+        "Was yesterday scorching hot?",
+        "Were your grandparents very generous?"
+      ]
+    },
+    {
+      "type_id": 4,
+      "name": "Wh- Question",
+      "formula": "[Wh-word] + [Be-verb] + [Subject] + [Complement] + ?",
+      "explanation": "Inquires about specific information (Who = identity, Where = location, What = profession/item, Why = reason, How = state/mood, When = time).",
+      "examples": [
+        "Who is he? (identity)",
+        "What is this? (thing/definition)",
+        "Where is he? (location)",
+        "Why is he here? (reason)",
+        "How is he today? (condition/mood)",
+        "When was he here? (time)"
+      ]
+    }
+  ],
+  "subject_verb_matrix": [
+    {
+      "subject": "I",
+      "present_affirmative": "am (I'm)",
+      "present_negative": "am not (I'm not)",
+      "past_affirmative": "was",
+      "past_negative": "was not (wasn't)"
+    },
+    {
+      "subject": "He / She / It / Singular Noun",
+      "present_affirmative": "is (He's, She's, It's)",
+      "present_negative": "is not (isn't)",
+      "past_affirmative": "was",
+      "past_negative": "was not (wasn't)"
+    },
+    {
+      "subject": "We / You / They / Plural Nouns",
+      "present_affirmative": "are (We're, You're, They're)",
+      "present_negative": "are not (aren't)",
+      "past_affirmative": "were",
+      "past_negative": "were not (weren't)"
+    },
+    {
+      "subject": "There (Singular / Plural)",
+      "present_affirmative": "there is / there are",
+      "present_negative": "there is not (isn't) / there are not (aren't)",
+      "past_affirmative": "there was / there were",
+      "past_negative": "there was not (wasn't) / there were not (weren't)"
+    }
+  ]
+}

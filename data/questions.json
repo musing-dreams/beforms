@@ -1,0 +1,1133 @@
+{
+  "title": "Be-Forms Practice Questions Repository",
+  "description": "Question bank for practicing 'be' as a main verb across all 4 sentence types (Positive Statement, Negative Statement, Yes/No Question, Wh- Question) using the provided vocabulary.",
+  "questions": [
+    {
+      "id": "q1",
+      "category": "Jobs & Professions",
+      "catIcon": "👨‍⚕️",
+      "baseSentence": "He is a doctor.",
+      "baseVerb": "is",
+      "baseTense": "present",
+      "baseType": "statement",
+      "targetType": "negative",
+      "prompt": "Listen to the sentence below, then speak its Negative Statement using your voice:",
+      "expectedAnswers": [
+        "he is not a doctor",
+        "he isn't a doctor",
+        "he's not a doctor"
+      ],
+      "formula": "[Subject] + is + not + [Complement]",
+      "ruleExplanation": "In negative statements with 'is', place 'not' directly after the verb.",
+      "simCorrect": "He is not a doctor.",
+      "simMistakes": [
+        "He is doctor.",
+        "He not a doctor.",
+        "Is he a doctor?"
+      ]
+    },
+    {
+      "id": "q2",
+      "category": "Jobs & Professions",
+      "catIcon": "👨‍⚕️",
+      "baseSentence": "He is a doctor.",
+      "baseVerb": "is",
+      "baseTense": "present",
+      "baseType": "statement",
+      "targetType": "yes_no",
+      "prompt": "Transform this sentence into a Yes/No Question and speak it aloud:",
+      "expectedAnswers": [
+        "is he a doctor",
+        "is he a doctor?"
+      ],
+      "formula": "Is + [Subject] + [Complement] + ?",
+      "ruleExplanation": "To form a Yes/No question, invert the order: place the Be-verb 'Is' at the beginning.",
+      "simCorrect": "Is he a doctor?",
+      "simMistakes": [
+        "He is a doctor?",
+        "Does he a doctor?",
+        "Who is he?"
+      ]
+    },
+    {
+      "id": "q3",
+      "category": "Jobs & Professions",
+      "catIcon": "👨‍⚕️",
+      "baseSentence": "He is a doctor.",
+      "baseVerb": "is",
+      "baseTense": "present",
+      "baseType": "statement",
+      "targetType": "wh_question",
+      "prompt": "Ask a Wh- Question inquiring about who he is or what his profession is:",
+      "expectedAnswers": [
+        "who is he",
+        "who is he?",
+        "what is he",
+        "what is he?",
+        "what is his job"
+      ],
+      "formula": "Who / What + is + he + ?",
+      "ruleExplanation": "Start with your Wh-question word followed immediately by 'is' and the subject.",
+      "simCorrect": "Who is he?",
+      "simMistakes": [
+        "Who he is?",
+        "Is he a doctor?",
+        "Where is he doctor?"
+      ]
+    },
+    {
+      "id": "q4",
+      "category": "Adjectives & Build",
+      "catIcon": "🏃‍♀️",
+      "baseSentence": "She is a fast runner.",
+      "baseVerb": "is",
+      "baseTense": "present",
+      "baseType": "statement",
+      "targetType": "negative",
+      "prompt": "Turn this into a Negative Statement orally:",
+      "expectedAnswers": [
+        "she is not a fast runner",
+        "she isn't a fast runner",
+        "she's not a fast runner"
+      ],
+      "formula": "[Subject] + is + not + a fast runner",
+      "ruleExplanation": "Add 'not' immediately after 'is'.",
+      "simCorrect": "She is not a fast runner.",
+      "simMistakes": [
+        "She is fast runner.",
+        "She not fast runner.",
+        "Is she a fast runner?"
+      ]
+    },
+    {
+      "id": "q5",
+      "category": "Adjectives & Build",
+      "catIcon": "🏃‍♀️",
+      "baseSentence": "She is a fast runner.",
+      "baseVerb": "is",
+      "baseTense": "present",
+      "baseType": "statement",
+      "targetType": "yes_no",
+      "prompt": "Make a Yes/No Question and speak it clearly:",
+      "expectedAnswers": [
+        "is she a fast runner",
+        "is she a fast runner?"
+      ],
+      "formula": "Is + she + a fast runner + ?",
+      "ruleExplanation": "Move 'Is' to the front before 'she'.",
+      "simCorrect": "Is she a fast runner?",
+      "simMistakes": [
+        "She is a fast runner?",
+        "Does she a fast runner?",
+        "She is fast?"
+      ]
+    },
+    {
+      "id": "q6",
+      "category": "Locations",
+      "catIcon": "🚪",
+      "baseSentence": "He is in the room.",
+      "baseVerb": "is",
+      "baseTense": "present",
+      "baseType": "statement",
+      "targetType": "wh_question",
+      "prompt": "Ask a Wh- Question inquiring about his location (Where):",
+      "expectedAnswers": [
+        "where is he",
+        "where is he?",
+        "where's he",
+        "where's he?"
+      ],
+      "formula": "Where + is + he + ?",
+      "ruleExplanation": "To ask about location, use 'Where' + 'is' + subject.",
+      "simCorrect": "Where is he?",
+      "simMistakes": [
+        "Where he is?",
+        "Where is in the room?",
+        "Is he in the room?"
+      ]
+    },
+    {
+      "id": "q7",
+      "category": "Locations",
+      "catIcon": "🏥",
+      "baseSentence": "She is at the hospital.",
+      "baseVerb": "is",
+      "baseTense": "present",
+      "baseType": "statement",
+      "targetType": "negative",
+      "prompt": "Speak the Negative Statement aloud:",
+      "expectedAnswers": [
+        "she is not at the hospital",
+        "she isn't at the hospital",
+        "she's not at the hospital"
+      ],
+      "formula": "She + is + not + at the hospital",
+      "ruleExplanation": "Place 'not' right after 'is'.",
+      "simCorrect": "She is not at the hospital.",
+      "simMistakes": [
+        "She not at the hospital.",
+        "She is at the hospital not.",
+        "Is she at hospital?"
+      ]
+    },
+    {
+      "id": "q8",
+      "category": "Locations",
+      "catIcon": "🏥",
+      "baseSentence": "She is at the hospital.",
+      "baseVerb": "is",
+      "baseTense": "present",
+      "baseType": "statement",
+      "targetType": "yes_no",
+      "prompt": "Convert this into a Yes/No Question orally:",
+      "expectedAnswers": [
+        "is she at the hospital",
+        "is she at the hospital?"
+      ],
+      "formula": "Is + she + at the hospital + ?",
+      "ruleExplanation": "Invert subject and verb: start with 'Is she...'.",
+      "simCorrect": "Is she at the hospital?",
+      "simMistakes": [
+        "She is at the hospital?",
+        "Where is she?",
+        "Does she at the hospital?"
+      ]
+    },
+    {
+      "id": "q9",
+      "category": "Adjectives & Wealth",
+      "catIcon": "🚗",
+      "baseSentence": "It is a very costly car.",
+      "baseVerb": "is",
+      "baseTense": "present",
+      "baseType": "statement",
+      "targetType": "negative",
+      "prompt": "Speak the Negative Statement orally:",
+      "expectedAnswers": [
+        "it is not a very costly car",
+        "it isn't a very costly car",
+        "it's not a very costly car"
+      ],
+      "formula": "It + is + not + a very costly car",
+      "ruleExplanation": "Place 'not' after 'is'.",
+      "simCorrect": "It is not a very costly car.",
+      "simMistakes": [
+        "It is very costly car.",
+        "It not a very costly car.",
+        "Is it costly?"
+      ]
+    },
+    {
+      "id": "q10",
+      "category": "Feelings & Wealth",
+      "catIcon": "💰",
+      "baseSentence": "I am very rich.",
+      "baseVerb": "am",
+      "baseTense": "present",
+      "baseType": "statement",
+      "targetType": "negative",
+      "prompt": "Speak the Negative Statement for this sentence:",
+      "expectedAnswers": [
+        "i am not very rich",
+        "i'm not very rich"
+      ],
+      "formula": "I + am + not + very rich",
+      "ruleExplanation": "With subject 'I', the verb is 'am'. Add 'not' after 'am'.",
+      "simCorrect": "I am not very rich.",
+      "simMistakes": [
+        "I not very rich.",
+        "I am very rich not.",
+        "I aren't rich."
+      ]
+    },
+    {
+      "id": "q11",
+      "category": "Feelings & Wealth",
+      "catIcon": "💰",
+      "baseSentence": "I am very rich.",
+      "baseVerb": "am",
+      "baseTense": "present",
+      "baseType": "statement",
+      "targetType": "yes_no",
+      "prompt": "Make a Yes/No Question inquiring about this state (Are you / Am I):",
+      "expectedAnswers": [
+        "are you very rich",
+        "are you very rich?",
+        "am i very rich",
+        "am i very rich?"
+      ],
+      "formula": "Are you / Am I + very rich + ?",
+      "ruleExplanation": "When speaking to another person, use 'Are you...?'; when asking yourself, use 'Am I...?'.",
+      "simCorrect": "Are you very rich?",
+      "simMistakes": [
+        "You are very rich?",
+        "Do you very rich?",
+        "Who is rich?"
+      ]
+    },
+    {
+      "id": "q12",
+      "category": "Personality",
+      "catIcon": "💛",
+      "baseSentence": "They are very kind.",
+      "baseVerb": "are",
+      "baseTense": "present",
+      "baseType": "statement",
+      "targetType": "negative",
+      "prompt": "Speak the Negative Statement orally:",
+      "expectedAnswers": [
+        "they are not very kind",
+        "they aren't very kind",
+        "they're not very kind"
+      ],
+      "formula": "They + are + not + very kind",
+      "ruleExplanation": "Place 'not' after 'are'.",
+      "simCorrect": "They are not very kind.",
+      "simMistakes": [
+        "They not very kind.",
+        "They are very kind not.",
+        "Are they kind?"
+      ]
+    },
+    {
+      "id": "q13",
+      "category": "Personality",
+      "catIcon": "💛",
+      "baseSentence": "They are very kind.",
+      "baseVerb": "are",
+      "baseTense": "present",
+      "baseType": "statement",
+      "targetType": "yes_no",
+      "prompt": "Turn this into a Yes/No Question and speak it aloud:",
+      "expectedAnswers": [
+        "are they very kind",
+        "are they very kind?"
+      ],
+      "formula": "Are + they + very kind + ?",
+      "ruleExplanation": "Start with 'Are' followed by 'they'.",
+      "simCorrect": "Are they very kind?",
+      "simMistakes": [
+        "They are very kind?",
+        "Do they very kind?",
+        "How are they?"
+      ]
+    },
+    {
+      "id": "q14",
+      "category": "Identity & Nationality",
+      "catIcon": "🇮🇳",
+      "baseSentence": "We are Indians.",
+      "baseVerb": "are",
+      "baseTense": "present",
+      "baseType": "statement",
+      "targetType": "negative",
+      "prompt": "Speak the Negative Statement using your voice:",
+      "expectedAnswers": [
+        "we are not indians",
+        "we aren't indians",
+        "we're not indians"
+      ],
+      "formula": "We + are + not + Indians",
+      "ruleExplanation": "Insert 'not' after 'are'.",
+      "simCorrect": "We are not Indians.",
+      "simMistakes": [
+        "We not Indians.",
+        "Are we Indians?",
+        "We are Indians not."
+      ]
+    },
+    {
+      "id": "q15",
+      "category": "Age Stages",
+      "catIcon": "🎂",
+      "baseSentence": "You are 10 years old.",
+      "baseVerb": "are",
+      "baseTense": "present",
+      "baseType": "statement",
+      "targetType": "yes_no",
+      "prompt": "Ask a Yes/No Question inquiring about age:",
+      "expectedAnswers": [
+        "are you 10 years old",
+        "are you 10 years old?",
+        "are you ten years old",
+        "are you ten years old?"
+      ],
+      "formula": "Are + you + 10 years old + ?",
+      "ruleExplanation": "Invert 'You are' into 'Are you...?'.",
+      "simCorrect": "Are you 10 years old?",
+      "simMistakes": [
+        "You are 10 years old?",
+        "How old are you?",
+        "Do you 10 years old?"
+      ]
+    },
+    {
+      "id": "q16",
+      "category": "Age Stages",
+      "catIcon": "🎂",
+      "baseSentence": "You are 10 years old.",
+      "baseVerb": "are",
+      "baseTense": "present",
+      "baseType": "statement",
+      "targetType": "wh_question",
+      "prompt": "Ask a Wh- Question inquiring about age (How old):",
+      "expectedAnswers": [
+        "how old are you",
+        "how old are you?",
+        "how old are they",
+        "how old is he"
+      ],
+      "formula": "How old + are + you + ?",
+      "ruleExplanation": "Use 'How old' + 'are' + subject.",
+      "simCorrect": "How old are you?",
+      "simMistakes": [
+        "How you are old?",
+        "Are you 10 years old?",
+        "What is your old?"
+      ]
+    },
+    {
+      "id": "q17",
+      "category": "Existential 'There is'",
+      "catIcon": "🐍",
+      "baseSentence": "There is a snake in the class.",
+      "baseVerb": "is",
+      "baseTense": "present",
+      "baseType": "statement",
+      "targetType": "negative",
+      "prompt": "Speak the Negative Statement orally:",
+      "expectedAnswers": [
+        "there is not a snake in the class",
+        "there isn't a snake in the class",
+        "there is no snake in the class"
+      ],
+      "formula": "There + is + not + a snake in the class",
+      "ruleExplanation": "Place 'not' right after 'is'.",
+      "simCorrect": "There is not a snake in the class.",
+      "simMistakes": [
+        "There not a snake in the class.",
+        "Is there a snake in the class?",
+        "There is snake class."
+      ]
+    },
+    {
+      "id": "q18",
+      "category": "Existential 'There is'",
+      "catIcon": "🐍",
+      "baseSentence": "There is a snake in the class.",
+      "baseVerb": "is",
+      "baseTense": "present",
+      "baseType": "statement",
+      "targetType": "yes_no",
+      "prompt": "Invert this into a Yes/No Question and speak it aloud:",
+      "expectedAnswers": [
+        "is there a snake in the class",
+        "is there a snake in the class?"
+      ],
+      "formula": "Is + there + a snake in the class + ?",
+      "ruleExplanation": "Invert 'There is' to 'Is there...?'.",
+      "simCorrect": "Is there a snake in the class?",
+      "simMistakes": [
+        "There is a snake in the class?",
+        "Does there a snake?",
+        "What is in the class?"
+      ]
+    },
+    {
+      "id": "q19",
+      "category": "Existential 'There is'",
+      "catIcon": "🐍",
+      "baseSentence": "There is a snake in the class.",
+      "baseVerb": "is",
+      "baseTense": "present",
+      "baseType": "statement",
+      "targetType": "wh_question",
+      "prompt": "Ask a Wh- Question inquiring about what is in the class or where the snake is:",
+      "expectedAnswers": [
+        "what is in the class",
+        "what is in the class?",
+        "what is there in the class",
+        "what is there in the class?",
+        "where is the snake",
+        "where is the snake?"
+      ],
+      "formula": "What + is + in the class + ?  OR  Where + is + the snake + ?",
+      "ruleExplanation": "Use 'What is in the class?' or 'Where is the snake?'.",
+      "simCorrect": "What is in the class?",
+      "simMistakes": [
+        "What there is?",
+        "Is there a snake?",
+        "Where snake is?"
+      ]
+    },
+    {
+      "id": "q20",
+      "category": "Time & Weather",
+      "catIcon": "☀️",
+      "baseSentence": "Yesterday was scorching hot.",
+      "baseVerb": "was",
+      "baseTense": "past",
+      "baseType": "statement",
+      "targetType": "negative",
+      "prompt": "Speak the Negative Statement for this past sentence:",
+      "expectedAnswers": [
+        "yesterday was not scorching hot",
+        "yesterday wasn't scorching hot",
+        "it was not scorching hot yesterday",
+        "it wasn't scorching hot yesterday"
+      ],
+      "formula": "Yesterday + was + not + scorching hot",
+      "ruleExplanation": "For past singular 'was', add 'not' after 'was'.",
+      "simCorrect": "Yesterday was not scorching hot.",
+      "simMistakes": [
+        "Yesterday not was scorching hot.",
+        "Was yesterday scorching hot?",
+        "Yesterday is not hot."
+      ]
+    },
+    {
+      "id": "q21",
+      "category": "Time & Weather",
+      "catIcon": "☀️",
+      "baseSentence": "Yesterday was scorching hot.",
+      "baseVerb": "was",
+      "baseTense": "past",
+      "baseType": "statement",
+      "targetType": "yes_no",
+      "prompt": "Make a Yes/No Question in the past tense:",
+      "expectedAnswers": [
+        "was yesterday scorching hot",
+        "was yesterday scorching hot?",
+        "was it scorching hot yesterday",
+        "was it scorching hot yesterday?"
+      ],
+      "formula": "Was + yesterday + scorching hot + ?",
+      "ruleExplanation": "Start with past be-verb 'Was'.",
+      "simCorrect": "Was yesterday scorching hot?",
+      "simMistakes": [
+        "Yesterday was scorching hot?",
+        "Did yesterday scorching hot?",
+        "Is yesterday hot?"
+      ]
+    },
+    {
+      "id": "q22",
+      "category": "Time & Weather",
+      "catIcon": "☀️",
+      "baseSentence": "Yesterday was scorching hot.",
+      "baseVerb": "was",
+      "baseTense": "past",
+      "baseType": "statement",
+      "targetType": "wh_question",
+      "prompt": "Ask a Wh- Question inquiring about yesterday's weather (How was...):",
+      "expectedAnswers": [
+        "how was the weather yesterday",
+        "how was the weather yesterday?",
+        "how was yesterday",
+        "how was yesterday?"
+      ],
+      "formula": "How + was + the weather yesterday + ?",
+      "ruleExplanation": "Use 'How was the weather yesterday?'.",
+      "simCorrect": "How was the weather yesterday?",
+      "simMistakes": [
+        "How yesterday was?",
+        "Was yesterday hot?",
+        "What was weather yesterday?"
+      ]
+    },
+    {
+      "id": "q23",
+      "category": "Feelings & Moods",
+      "catIcon": "😌",
+      "baseSentence": "She was very calm and relaxed.",
+      "baseVerb": "was",
+      "baseTense": "past",
+      "baseType": "statement",
+      "targetType": "negative",
+      "prompt": "Speak the Negative Statement using past be-form:",
+      "expectedAnswers": [
+        "she was not very calm and relaxed",
+        "she wasn't very calm and relaxed"
+      ],
+      "formula": "She + was + not + very calm and relaxed",
+      "ruleExplanation": "Place 'not' after 'was'.",
+      "simCorrect": "She was not very calm and relaxed.",
+      "simMistakes": [
+        "She not was calm.",
+        "She was calm not.",
+        "Was she calm?"
+      ]
+    },
+    {
+      "id": "q24",
+      "category": "Feelings & Moods",
+      "catIcon": "😌",
+      "baseSentence": "She was very calm and relaxed.",
+      "baseVerb": "was",
+      "baseTense": "past",
+      "baseType": "statement",
+      "targetType": "yes_no",
+      "prompt": "Convert this into a Yes/No Question in the past:",
+      "expectedAnswers": [
+        "was she very calm and relaxed",
+        "was she very calm and relaxed?",
+        "was she calm and relaxed",
+        "was she calm and relaxed?"
+      ],
+      "formula": "Was + she + very calm and relaxed + ?",
+      "ruleExplanation": "Invert to 'Was she...'.",
+      "simCorrect": "Was she very calm and relaxed?",
+      "simMistakes": [
+        "She was very calm and relaxed?",
+        "Did she very calm?",
+        "How was she?"
+      ]
+    },
+    {
+      "id": "q25",
+      "category": "Family & Relations",
+      "catIcon": "👨‍👩‍👧",
+      "baseSentence": "My grandparents were very generous.",
+      "baseVerb": "were",
+      "baseTense": "past",
+      "baseType": "statement",
+      "targetType": "negative",
+      "prompt": "Speak the Negative Statement using 'were not / weren't':",
+      "expectedAnswers": [
+        "my grandparents were not very generous",
+        "my grandparents weren't very generous"
+      ],
+      "formula": "My grandparents + were + not + very generous",
+      "ruleExplanation": "With plural past subject, use 'were not' or 'weren't'.",
+      "simCorrect": "My grandparents were not very generous.",
+      "simMistakes": [
+        "My grandparents was not generous.",
+        "My grandparents not were generous.",
+        "Were they generous?"
+      ]
+    },
+    {
+      "id": "q26",
+      "category": "Family & Relations",
+      "catIcon": "👨‍👩‍👧",
+      "baseSentence": "My grandparents were very generous.",
+      "baseVerb": "were",
+      "baseTense": "past",
+      "baseType": "statement",
+      "targetType": "yes_no",
+      "prompt": "Make a Yes/No Question starting with the past plural be-verb 'Were':",
+      "expectedAnswers": [
+        "were your grandparents very generous",
+        "were your grandparents very generous?",
+        "were my grandparents very generous",
+        "were my grandparents very generous?"
+      ],
+      "formula": "Were + your grandparents + very generous + ?",
+      "ruleExplanation": "Start with 'Were' + subject.",
+      "simCorrect": "Were your grandparents very generous?",
+      "simMistakes": [
+        "Your grandparents were very generous?",
+        "Did your grandparents generous?",
+        "Who were generous?"
+      ]
+    },
+    {
+      "id": "q27",
+      "category": "Jobs & Professions",
+      "catIcon": "🎨",
+      "baseSentence": "Her brother is not an artist.",
+      "baseVerb": "is",
+      "baseTense": "present",
+      "baseType": "negative",
+      "targetType": "statement",
+      "prompt": "Convert this into an Affirmative (Positive) Statement:",
+      "expectedAnswers": [
+        "her brother is an artist",
+        "her brother's an artist"
+      ],
+      "formula": "Her brother + is + an artist (remove 'not')",
+      "ruleExplanation": "Remove 'not' to transform into an affirmative statement.",
+      "simCorrect": "Her brother is an artist.",
+      "simMistakes": [
+        "Her brother is not an artist.",
+        "Is her brother an artist?",
+        "Her brother artist."
+      ]
+    },
+    {
+      "id": "q28",
+      "category": "Weather & Time",
+      "catIcon": "🌧️",
+      "baseSentence": "It is a rainy morning.",
+      "baseVerb": "is",
+      "baseTense": "present",
+      "baseType": "statement",
+      "targetType": "yes_no",
+      "prompt": "Transform this into a Yes/No Question and speak it:",
+      "expectedAnswers": [
+        "is it a rainy morning",
+        "is it a rainy morning?"
+      ],
+      "formula": "Is + it + a rainy morning + ?",
+      "ruleExplanation": "Invert to 'Is it a rainy morning?'.",
+      "simCorrect": "Is it a rainy morning?",
+      "simMistakes": [
+        "It is a rainy morning?",
+        "Does it a rainy morning?",
+        "How is the morning?"
+      ]
+    },
+    {
+      "id": "q29",
+      "category": "Feelings & Moods",
+      "catIcon": "😃",
+      "baseSentence": "The children are excited and thrilled.",
+      "baseVerb": "are",
+      "baseTense": "present",
+      "baseType": "statement",
+      "targetType": "negative",
+      "prompt": "Speak the Negative Statement aloud:",
+      "expectedAnswers": [
+        "the children are not excited and thrilled",
+        "the children aren't excited and thrilled"
+      ],
+      "formula": "The children + are + not + excited and thrilled",
+      "ruleExplanation": "Insert 'not' after 'are'.",
+      "simCorrect": "The children are not excited and thrilled.",
+      "simMistakes": [
+        "The children not are excited.",
+        "The children are excited not.",
+        "Are the children excited?"
+      ]
+    },
+    {
+      "id": "q30",
+      "category": "Jobs & Professions",
+      "catIcon": "⚖️",
+      "baseSentence": "His uncle is a talented lawyer.",
+      "baseVerb": "is",
+      "baseTense": "present",
+      "baseType": "statement",
+      "targetType": "wh_question",
+      "prompt": "Ask a Wh- Question inquiring about what his uncle's profession is or who he is:",
+      "expectedAnswers": [
+        "what is his uncle",
+        "what is his uncle?",
+        "who is a talented lawyer",
+        "who is a talented lawyer?",
+        "what does his uncle do"
+      ],
+      "formula": "What + is + his uncle + ?  OR  Who + is + a talented lawyer + ?",
+      "ruleExplanation": "Use 'What is his uncle?' or 'Who is a talented lawyer?'.",
+      "simCorrect": "What is his uncle?",
+      "simMistakes": [
+        "What his uncle is?",
+        "Is his uncle a lawyer?",
+        "Where is his uncle?"
+      ]
+    },
+    {
+      "id": "q31",
+      "category": "Jobs & Professions",
+      "catIcon": "👨‍⚕️",
+      "baseSentence": "He is not a doctor.",
+      "baseVerb": "is",
+      "baseTense": "present",
+      "baseType": "negative",
+      "targetType": "statement",
+      "prompt": "Convert this into an Affirmative (Positive) Statement and speak it aloud:",
+      "expectedAnswers": [
+        "he is a doctor",
+        "he's a doctor"
+      ],
+      "formula": "[Subject] + is + a doctor (remove 'not')",
+      "ruleExplanation": "To form a positive statement, remove the negation word 'not'.",
+      "simCorrect": "He is a doctor.",
+      "simMistakes": [
+        "He is not a doctor.",
+        "Is he a doctor?",
+        "He a doctor."
+      ]
+    },
+    {
+      "id": "q32",
+      "category": "Adjectives & Build",
+      "catIcon": "🏃‍♀️",
+      "baseSentence": "She is not a fast runner.",
+      "baseVerb": "is",
+      "baseTense": "present",
+      "baseType": "negative",
+      "targetType": "statement",
+      "prompt": "Speak the Positive Statement orally:",
+      "expectedAnswers": [
+        "she is a fast runner",
+        "she's a fast runner"
+      ],
+      "formula": "[Subject] + is + a fast runner",
+      "ruleExplanation": "Remove 'not' to make the sentence affirmative.",
+      "simCorrect": "She is a fast runner.",
+      "simMistakes": [
+        "She is not a fast runner.",
+        "Is she a fast runner?",
+        "She fast runner."
+      ]
+    },
+    {
+      "id": "q33",
+      "category": "Personality",
+      "catIcon": "💛",
+      "baseSentence": "They are not very kind.",
+      "baseVerb": "are",
+      "baseTense": "present",
+      "baseType": "negative",
+      "targetType": "statement",
+      "prompt": "Transform into a Positive Statement using your voice:",
+      "expectedAnswers": [
+        "they are very kind",
+        "they're very kind"
+      ],
+      "formula": "They + are + very kind",
+      "ruleExplanation": "Remove 'not' to state the positive fact.",
+      "simCorrect": "They are very kind.",
+      "simMistakes": [
+        "They are not kind.",
+        "Are they kind?",
+        "They kind."
+      ]
+    },
+    {
+      "id": "q34",
+      "category": "Feelings & Wealth",
+      "catIcon": "💰",
+      "baseSentence": "I am not very rich.",
+      "baseVerb": "am",
+      "baseTense": "present",
+      "baseType": "negative",
+      "targetType": "statement",
+      "prompt": "Speak the Positive Statement using your voice:",
+      "expectedAnswers": [
+        "i am very rich",
+        "i'm very rich"
+      ],
+      "formula": "I + am + very rich",
+      "ruleExplanation": "Remove 'not' to express the positive state.",
+      "simCorrect": "I am very rich.",
+      "simMistakes": [
+        "I am not very rich.",
+        "Am I rich?",
+        "I very rich."
+      ]
+    },
+    {
+      "id": "q35",
+      "category": "Identity & Nationality",
+      "catIcon": "🇮🇳",
+      "baseSentence": "We are not Indians.",
+      "baseVerb": "are",
+      "baseTense": "present",
+      "baseType": "negative",
+      "targetType": "statement",
+      "prompt": "Speak the Positive Statement orally:",
+      "expectedAnswers": [
+        "we are indians",
+        "we're indians"
+      ],
+      "formula": "We + are + Indians",
+      "ruleExplanation": "Remove 'not' to form the positive statement.",
+      "simCorrect": "We are Indians.",
+      "simMistakes": [
+        "We are not Indians.",
+        "Are we Indians?",
+        "We Indians."
+      ]
+    },
+    {
+      "id": "q36",
+      "category": "Existential 'There is'",
+      "catIcon": "🐍",
+      "baseSentence": "There is not a snake in the class.",
+      "baseVerb": "is",
+      "baseTense": "present",
+      "baseType": "negative",
+      "targetType": "statement",
+      "prompt": "Turn this into a Positive Statement:",
+      "expectedAnswers": [
+        "there is a snake in the class"
+      ],
+      "formula": "There + is + a snake in the class",
+      "ruleExplanation": "Remove 'not' to assert existence with 'There is'.",
+      "simCorrect": "There is a snake in the class.",
+      "simMistakes": [
+        "There is no snake in the class.",
+        "Is there a snake in the class?",
+        "There not snake."
+      ]
+    },
+    {
+      "id": "q37",
+      "category": "Time & Weather",
+      "catIcon": "☀️",
+      "baseSentence": "Yesterday was not scorching hot.",
+      "baseVerb": "was",
+      "baseTense": "past",
+      "baseType": "negative",
+      "targetType": "statement",
+      "prompt": "Speak the Positive Statement in the past tense:",
+      "expectedAnswers": [
+        "yesterday was scorching hot",
+        "it was scorching hot yesterday"
+      ],
+      "formula": "Yesterday + was + scorching hot",
+      "ruleExplanation": "Remove 'not' while keeping the past be-verb 'was'.",
+      "simCorrect": "Yesterday was scorching hot.",
+      "simMistakes": [
+        "Yesterday was not hot.",
+        "Was yesterday hot?",
+        "Yesterday hot."
+      ]
+    },
+    {
+      "id": "q38",
+      "category": "Feelings & Moods",
+      "catIcon": "😌",
+      "baseSentence": "She was not calm and relaxed.",
+      "baseVerb": "was",
+      "baseTense": "past",
+      "baseType": "negative",
+      "targetType": "statement",
+      "prompt": "Convert this into a Positive Statement:",
+      "expectedAnswers": [
+        "she was calm and relaxed",
+        "she was very calm and relaxed"
+      ],
+      "formula": "She + was + calm and relaxed",
+      "ruleExplanation": "Remove 'not' to affirm her past mood.",
+      "simCorrect": "She was calm and relaxed.",
+      "simMistakes": [
+        "She was not calm.",
+        "Was she calm?",
+        "She not calm."
+      ]
+    },
+    {
+      "id": "q39",
+      "category": "Family & Relations",
+      "catIcon": "👨‍👩‍👧",
+      "baseSentence": "My grandparents were not very generous.",
+      "baseVerb": "were",
+      "baseTense": "past",
+      "baseType": "negative",
+      "targetType": "statement",
+      "prompt": "Speak the Positive Statement using the past plural 'were':",
+      "expectedAnswers": [
+        "my grandparents were very generous",
+        "my grandparents were generous"
+      ],
+      "formula": "My grandparents + were + very generous",
+      "ruleExplanation": "Remove 'not' while retaining the plural past be-verb 'were'.",
+      "simCorrect": "My grandparents were very generous.",
+      "simMistakes": [
+        "My grandparents were not generous.",
+        "Were they generous?",
+        "My grandparents was generous."
+      ]
+    },
+    {
+      "id": "q40",
+      "category": "Personality",
+      "catIcon": "🌟",
+      "baseSentence": "The shopkeeper is not polite.",
+      "baseVerb": "is",
+      "baseTense": "present",
+      "baseType": "negative",
+      "targetType": "statement",
+      "prompt": "Speak the Positive Statement aloud:",
+      "expectedAnswers": [
+        "the shopkeeper is polite"
+      ],
+      "formula": "The shopkeeper + is + polite",
+      "ruleExplanation": "Remove 'not' to form the positive description.",
+      "simCorrect": "The shopkeeper is polite.",
+      "simMistakes": [
+        "The shopkeeper is not polite.",
+        "Is the shopkeeper polite?",
+        "Shopkeeper polite."
+      ]
+    },
+    {
+      "id": "q41",
+      "category": "Weather & Time",
+      "catIcon": "🌧️",
+      "baseSentence": "Is it a rainy morning?",
+      "baseVerb": "is",
+      "baseTense": "present",
+      "baseType": "yes_no",
+      "targetType": "statement",
+      "prompt": "Convert this question into a Positive Statement:",
+      "expectedAnswers": [
+        "it is a rainy morning",
+        "it's a rainy morning"
+      ],
+      "formula": "It + is + a rainy morning",
+      "ruleExplanation": "Change the question into a statement by placing the subject 'It' before 'is'.",
+      "simCorrect": "It is a rainy morning.",
+      "simMistakes": [
+        "Is it a rainy morning?",
+        "It is rainy morning not.",
+        "It a rainy morning."
+      ]
+    },
+    {
+      "id": "q42",
+      "category": "Jobs & Professions",
+      "catIcon": "👩‍🏫",
+      "baseSentence": "Is she a supportive teacher?",
+      "baseVerb": "is",
+      "baseTense": "present",
+      "baseType": "yes_no",
+      "targetType": "statement",
+      "prompt": "Convert this question into a Positive Statement:",
+      "expectedAnswers": [
+        "she is a supportive teacher",
+        "she's a supportive teacher"
+      ],
+      "formula": "She + is + a supportive teacher",
+      "ruleExplanation": "Place 'She' first, followed by 'is'.",
+      "simCorrect": "She is a supportive teacher.",
+      "simMistakes": [
+        "Is she a teacher?",
+        "She teacher.",
+        "She does a teacher."
+      ]
+    },
+    {
+      "id": "q43",
+      "category": "Locations",
+      "catIcon": "🏥",
+      "baseSentence": "She is at the hospital.",
+      "baseVerb": "is",
+      "baseTense": "present",
+      "baseType": "statement",
+      "targetType": "wh_question",
+      "prompt": "Ask a Wh- Question inquiring about her location (Where):",
+      "expectedAnswers": [
+        "where is she",
+        "where is she?",
+        "where's she",
+        "where's she?"
+      ],
+      "formula": "Where + is + she + ?",
+      "ruleExplanation": "To ask about location, use 'Where' + 'is' + subject.",
+      "simCorrect": "Where is she?",
+      "simMistakes": [
+        "Where she is?",
+        "Is she at hospital?",
+        "Who is at hospital?"
+      ]
+    },
+    {
+      "id": "q44",
+      "category": "Feelings & Moods",
+      "catIcon": "😢",
+      "baseSentence": "He is sad and depressed.",
+      "baseVerb": "is",
+      "baseTense": "present",
+      "baseType": "statement",
+      "targetType": "wh_question",
+      "prompt": "Ask a Wh- Question inquiring about how he feels or why he feels this way (How / Why):",
+      "expectedAnswers": [
+        "how is he",
+        "how is he?",
+        "how is he today",
+        "how is he today?",
+        "why is he sad",
+        "why is he sad?",
+        "who is sad"
+      ],
+      "formula": "How / Why + is + he + ?",
+      "ruleExplanation": "Inquire about mood using 'How is he?' or 'Why is he sad?'.",
+      "simCorrect": "How is he today?",
+      "simMistakes": [
+        "How he is?",
+        "Is he sad?",
+        "Why he is sad?"
+      ]
+    },
+    {
+      "id": "q45",
+      "category": "Weather & Time",
+      "catIcon": "🕰️",
+      "baseSentence": "He was here in the morning.",
+      "baseVerb": "was",
+      "baseTense": "past",
+      "baseType": "statement",
+      "targetType": "wh_question",
+      "prompt": "Ask a Wh- Question inquiring about the time (When was he here):",
+      "expectedAnswers": [
+        "when was he here",
+        "when was he here?",
+        "where was he",
+        "where was he?"
+      ],
+      "formula": "When + was + he + here + ?",
+      "ruleExplanation": "To ask about time in the past, use 'When' + 'was' + subject + here.",
+      "simCorrect": "When was he here?",
+      "simMistakes": [
+        "When he was here?",
+        "Was he here?",
+        "What was he here?"
+      ]
+    },
+    {
+      "id": "q46",
+      "category": "Adjectives & Wealth",
+      "catIcon": "🚗",
+      "baseSentence": "It is a very costly car.",
+      "baseVerb": "is",
+      "baseTense": "present",
+      "baseType": "statement",
+      "targetType": "wh_question",
+      "prompt": "Ask a Wh- Question inquiring about what this object is (What is this / What is it):",
+      "expectedAnswers": [
+        "what is this",
+        "what is this?",
+        "what is it",
+        "what is it?"
+      ],
+      "formula": "What + is + this / it + ?",
+      "ruleExplanation": "To ask about an object, start with 'What' + 'is' + subject.",
+      "simCorrect": "What is this?",
+      "simMistakes": [
+        "What this is?",
+        "Is this a costly car?",
+        "How is car?"
+      ]
+    },
+    {
+      "id": "q47",
+      "category": "Personality",
+      "catIcon": "🌟",
+      "baseSentence": "My daughter is honest and talented.",
+      "baseVerb": "is",
+      "baseTense": "present",
+      "baseType": "statement",
+      "targetType": "wh_question",
+      "prompt": "Ask a Wh- Question inquiring about who is honest and talented (Who):",
+      "expectedAnswers": [
+        "who is honest and talented",
+        "who is honest and talented?",
+        "who is talented",
+        "who is talented?"
+      ],
+      "formula": "Who + is + honest and talented + ?",
+      "ruleExplanation": "To inquire about a person, start with 'Who' + 'is' + complement.",
+      "simCorrect": "Who is honest and talented?",
+      "simMistakes": [
+        "Who honest is?",
+        "Is daughter honest?",
+        "What is daughter?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Be-Forms Oral Mastery | Practice 'Be' as a Main Verb</title>
+  <meta name="description" content="Master English 'Be' forms (am, is, are, was, were) as main verbs across positive statements, negative statements, yes/no questions, and wh-questions with real-time voice practice and diagnostic feedback.">
+  
+  <!-- Modern Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Ambient Floating Background Shapes -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <div class="app-wrapper">
+    <!-- Navigation / Header -->
+    <header class="app-header">
+      <div class="header-content">
+        <div class="brand">
+          <div class="logo-icon">
+            <span class="verb-badge">BE</span>
+            <span class="mic-glyph">🎙️</span>
+          </div>
+          <div class="brand-text">
+            <h1 class="brand-title">Be-Forms Voice Academy</h1>
+            <p class="brand-sub">Master Am, Is, Are, Was, Were as Main Verbs</p>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <button id="btn-action-plan" class="action-btn secondary" title="View 7-Day Speaking Action Plan">
+            <span class="icon">📋</span> Action Plan
+          </button>
+          <button id="btn-grammar-guide" class="action-btn secondary" title="Grammar Rules & 4 Sentence Types">
+            <span class="icon">📖</span> Rules Guide
+          </button>
+          <button id="btn-word-bank" class="action-btn secondary" title="Browse Vocabulary Bank">
+            <span class="icon">📚</span> Word Bank
+          </button>
+          <button id="btn-json-data" class="action-btn secondary" title="View & Inspect Raw JSON Files">
+            <span class="icon">📁</span> JSON Data
+          </button>
+          <button id="btn-toggle-voice" class="action-btn icon-only" title="Toggle Teacher Audio Voice" aria-label="Toggle Teacher Voice">
+            <span id="voice-icon">🔊</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="main-container">
+      
+      <!-- SESSION CONTROLLER & PROGRESS BAR -->
+      <section class="session-tracker-card" id="session-tracker">
+        <div class="tracker-header">
+          <div class="tracker-info">
+            <span class="session-pill">Session Practice</span>
+            <h2 class="question-number" id="question-indicator">Question 1 of 10</h2>
+          </div>
+          <div class="tracker-stats">
+            <div class="stat-pill score-pill">
+              <span class="stat-label">Score</span>
+              <span class="stat-val" id="live-score">0 / 100</span>
+            </div>
+            <div class="stat-pill streak-pill">
+              <span class="stat-label">Correct</span>
+              <span class="stat-val" id="correct-count">0</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Progress bar with 10 dots -->
+        <div class="progress-bar-container">
+          <div class="progress-track">
+            <div class="progress-fill" id="progress-fill" style="width: 10%;"></div>
+          </div>
+          <div class="step-dots" id="step-dots">
+            <!-- 10 dots injected by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ACTIVE PRACTICE INTERFACE -->
+      <section class="practice-card" id="practice-card">
+        <!-- Question Topic & Target Badge -->
+        <div class="card-badges">
+          <span class="category-badge" id="category-badge">
+            <span class="cat-icon" id="cat-icon">👨‍⚕️</span>
+            <span id="cat-title">Jobs & Professions</span>
+          </span>
+          <span class="target-type-badge" id="target-type-badge">
+            <span class="badge-dot"></span>
+            <span id="target-type-title">Negative Statement</span>
+          </span>
+        </div>
+
+        <!-- Prompt Instruction -->
+        <div class="prompt-box">
+          <span class="prompt-instruction-label">Your Speaking Challenge:</span>
+          <h3 class="challenge-instruction" id="challenge-instruction">
+            Listen to the sentence below, then speak its <span class="highlight-target">Negative Statement</span> using your voice.
+          </h3>
+        </div>
+
+        <!-- Base Sentence Display -->
+        <div class="base-sentence-card">
+          <div class="sentence-label">Base Sentence (Observe the 'Be' verb):</div>
+          <div class="sentence-content">
+            <p class="base-sentence-text" id="base-sentence-text">
+              He <span class="be-highlight">is</span> a doctor.
+            </p>
+            <button id="btn-listen-base" class="listen-btn" title="Listen to pronunciation">
+              <span class="icon">🔊</span> Hear Sentence
+            </button>
+          </div>
+          <div class="sentence-type-info" id="base-type-info">
+            Form: Positive Statement &bull; Verb: <strong>is</strong> (Present tense, singular)
+          </div>
+        </div>
+
+        <!-- Pedagogical Hint Accordion -->
+        <div class="quick-hint-bar">
+          <button id="btn-toggle-hint" class="hint-toggle-btn">
+            💡 <span>Grammar Tip & Formula</span> <span class="arrow-down">▾</span>
+          </button>
+          <div class="hint-content hidden" id="hint-content">
+            <p id="hint-formula-text">
+              <strong>Negative Formula:</strong> [Subject] + [am / is / are / was / were] + <strong>not</strong> + [Complement]
+            </p>
+            <p class="hint-example" id="hint-example-text">
+              Example: "He is a doctor" &rarr; "He is <strong>not</strong> a doctor" (or "He <strong>isn't</strong> a doctor").
+            </p>
+          </div>
+        </div>
+
+        <!-- VOICE INPUT / ORAL RESPONSE SECTION -->
+        <div class="oral-practice-area">
+          <div class="oral-heading">
+            <span class="oral-tag">🎙️ Oral Voice Response</span>
+            <span class="oral-sub">Speak clearly into your microphone</span>
+          </div>
+
+          <!-- Central Interactive Microphone -->
+          <div class="mic-control-center">
+            <div class="mic-halo-container" id="mic-halo">
+              <button id="btn-mic" class="mic-button" aria-label="Start Voice Recording" title="Click to Speak">
+                <span class="mic-svg-wrap">
+                  <svg viewBox="0 0 24 24" class="mic-icon" fill="currentColor">
+                    <path d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3z"/>
+                    <path d="M17 11c0 2.76-2.24 5-5 5s-5-2.24-5-5H5c0 3.53 2.61 6.43 6 6.92V21h2v-3.08c3.39-.49 6-3.39 6-6.92h-2z"/>
+                  </svg>
+                </span>
+                <span class="mic-ripple ring-1"></span>
+                <span class="mic-ripple ring-2"></span>
+              </button>
+            </div>
+
+            <!-- Visual Sound Waveform Canvas -->
+            <canvas id="waveform-canvas" width="280" height="40" class="waveform-canvas"></canvas>
+
+            <div class="mic-status-label" id="mic-status-text">
+              Click the microphone and speak your answer
+            </div>
+          </div>
+
+          <!-- Real-Time Spoken Transcript Display -->
+          <div class="transcript-box">
+            <div class="transcript-header">
+              <span class="transcript-title">What we heard:</span>
+              <button id="btn-edit-text" class="edit-text-btn" title="Edit text manually if microphone is quiet">
+                ✏️ Edit Spoken Text
+              </button>
+            </div>
+            <div class="transcript-output" id="transcript-display">
+              <span class="placeholder-text">Your spoken words will appear here in real-time...</span>
+            </div>
+            
+            <!-- Fallback / Manual Edit Input (hidden by default) -->
+            <div class="manual-input-wrap hidden" id="manual-input-wrap">
+              <input type="text" id="manual-text-input" placeholder="Type or adjust your answer here..." autocomplete="off">
+              <button id="btn-apply-manual" class="btn-sm">Use this</button>
+            </div>
+
+            <!-- Voice Simulation Presets (Quick-Test for Environments with No Mic) -->
+            <div class="quick-simulation-drawer">
+              <span class="sim-label">Quick Voice Test (Mic Simulator):</span>
+              <div class="sim-buttons" id="sim-buttons-container">
+                <!-- Injected dynamically with correct answer and common mistakes for instant demonstration -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="practice-action-buttons">
+            <button id="btn-submit-answer" class="primary-btn pulse-glow" disabled>
+              <span>Check Oral Answer</span> ✨
+            </button>
+            <button id="btn-clear-voice" class="ghost-btn">
+              <span>Reset & Speak Again</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- DIAGNOSTIC COACH / FEEDBACK PANEL (Hidden initially) -->
+        <div class="feedback-panel hidden" id="feedback-panel">
+          <!-- Populated by JS for Success or Error -->
+        </div>
+
+        <!-- Next Question Footer Navigation -->
+        <div class="card-footer-nav hidden" id="card-footer-nav">
+          <div class="attempts-info" id="attempts-info">
+            Attempts on this question: <strong>1</strong>
+          </div>
+          <button id="btn-next-question" class="primary-btn proceed-btn">
+            <span>Next Question</span> &rarr;
+          </button>
+        </div>
+      </section>
+
+      <!-- SESSION COMPLETION & FINAL ASSESSMENT CARD (Hidden until question 10 finished) -->
+      <section class="results-card hidden" id="results-card">
+        <div class="results-header">
+          <div class="trophy-badge" id="trophy-badge">🏆</div>
+          <h2 class="results-title" id="results-title">Practice Session Complete!</h2>
+          <p class="results-subtitle" id="results-subtitle">Here is your comprehensive Be-Forms Assessment</p>
+        </div>
+
+        <!-- Overall Score Ring & Stats -->
+        <div class="results-score-grid">
+          <div class="score-circle-card">
+            <div class="circular-progress" id="score-circle">
+              <div class="inner-circle">
+                <span class="final-score-val" id="final-score-val">90%</span>
+                <span class="final-score-label">Accuracy</span>
+              </div>
+            </div>
+            <div class="score-rating" id="score-stars">⭐⭐⭐⭐⭐</div>
+          </div>
+
+          <div class="results-summary-card">
+            <div class="summary-metric">
+              <span class="metric-title">Total Questions</span>
+              <span class="metric-val">10</span>
+            </div>
+            <div class="summary-metric">
+              <span class="metric-title">Correct on 1st Attempt</span>
+              <span class="metric-val" id="metric-first-try">8 / 10</span>
+            </div>
+            <div class="summary-metric">
+              <span class="metric-title">Speaking Fluency</span>
+              <span class="metric-val" id="metric-fluency">High</span>
+            </div>
+            <div class="summary-metric">
+              <span class="metric-title">Performance Tier</span>
+              <span class="metric-val tier-badge" id="metric-tier">Master ⭐</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pedagogical Evaluation & Encouraging Remark -->
+        <div class="assessment-remark-box">
+          <div class="remark-icon">💬</div>
+          <div class="remark-content">
+            <h4 class="remark-title">Teacher's Evaluation & Encouraging Remark</h4>
+            <p class="remark-body" id="teacher-remark-body">
+              Outstanding work! You demonstrated confidence and mastery over 'be' as a main verb in all four sentence types. Keep practicing aloud daily to reinforce natural English speech rhythm!
+            </p>
+          </div>
+        </div>
+
+        <!-- 10 Questions Detailed Breakdown Table -->
+        <div class="breakdown-section">
+          <h4 class="breakdown-title">Review of Your 10 Practice Questions:</h4>
+          <div class="breakdown-table-wrap">
+            <table class="breakdown-table">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Base Sentence</th>
+                  <th>Target Type</th>
+                  <th>Your Voice Answer</th>
+                  <th>Target Answer</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="breakdown-table-body">
+                <!-- Dynamically populated rows -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Results Actions -->
+        <div class="results-actions">
+          <button id="btn-restart-session" class="primary-btn pulse-glow">
+            <span>🔄 Practice New 10 Questions</span>
+          </button>
+          <button id="btn-read-aloud-report" class="action-btn secondary">
+            <span>🔊 Listen to Report</span>
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="app-footer">
+      <div class="footer-content">
+        <p>Built for oral English practice &bull; Practicing <strong>Am, Is, Are, Was, Were</strong> as main verbs across 4 sentence structures.</p>
+        <div class="footer-links">
+          <button class="footer-link" id="footer-btn-rules">Grammar Reference</button> &bull;
+          <button class="footer-link" id="footer-btn-plan">7-Day Plan</button> &bull;
+          <button class="footer-link" id="footer-btn-words">Word Bank</button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ==================== MODALS ==================== -->
+
+  <!-- 1. ACTION PLAN MODAL -->
+  <div class="modal-overlay hidden" id="modal-action-plan" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span class="modal-icon">📋</span>
+          <div>
+            <h3>Action Plan: 7-Day Oral Be-Forms Mastery</h3>
+            <p class="modal-subtitle">Follow this step-by-step roadmap to become fluent with 'be' verbs</p>
+          </div>
+        </div>
+        <button class="modal-close" data-close="modal-action-plan">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="plan-timeline">
+          <div class="plan-step">
+            <div class="step-num">Day 1</div>
+            <div class="step-details">
+              <h4>Present Be-Forms (Am, Is, Are) & Positive Statements</h4>
+              <p>Practice identifying subjects (I &rarr; am, He/She/It &rarr; is, We/You/They &rarr; are). Complete 2 sets of 10 practice questions focusing on professions and physical adjectives.</p>
+              <div class="prompt-box-inline">
+                <strong>Oral Action Prompt:</strong> "Stand in front of a mirror and introduce yourself and 3 family members using: 'I am...', 'My father is...', 'My cousins are...'."
+              </div>
+            </div>
+          </div>
+
+          <div class="plan-step">
+            <div class="step-num">Day 2</div>
+            <div class="step-details">
+              <h4>Past Be-Forms (Was, Were) & Time Phrases</h4>
+              <p>Practice converting present statements to the past (was with singular subjects, were with plural subjects) using time words (yesterday, morning, night, summer).</p>
+              <div class="prompt-box-inline">
+                <strong>Oral Action Prompt:</strong> "Describe yesterday's weather and how you felt using only 'was' and 'were' ('Yesterday was rainy. I was relaxed.')."
+              </div>
+            </div>
+          </div>
+
+          <div class="plan-step">
+            <div class="step-num">Day 3</div>
+            <div class="step-details">
+              <h4>Negative Statements & Natural Contractions</h4>
+              <p>Master inserting 'not' right after the be-form. Practice both full forms ("is not", "are not", "was not", "were not") and everyday spoken contractions ("isn't", "aren't", "wasn't", "weren't").</p>
+              <div class="prompt-box-inline">
+                <strong>Oral Action Prompt:</strong> "Convert 5 affirmative statements into negative statements aloud without hesitating."
+              </div>
+            </div>
+          </div>
+
+          <div class="plan-step">
+            <div class="step-num">Day 4</div>
+            <div class="step-details">
+              <h4>Yes/No Questions & Voice Intonation</h4>
+              <p>Train your speech organs to invert the subject and verb ("He is a doctor" &rarr; "Is he a doctor?"). Use rising intonation at the end of the question.</p>
+              <div class="prompt-box-inline">
+                <strong>Oral Action Prompt:</strong> "Ask 5 questions about people's jobs and feelings using 'Are you...?', 'Is she...?'."
+              </div>
+            </div>
+          </div>
+
+          <div class="plan-step">
+            <div class="step-num">Day 5</div>
+            <div class="step-details">
+              <h4>Wh- Questions (Who, Where, Why, What, How, When)</h4>
+              <p>Combine Question Words with Be-Forms: Who (person), Where (location), How (mood/condition), What (job/item), Why (reason), When (time).</p>
+              <div class="prompt-box-inline">
+                <strong>Oral Action Prompt:</strong> "Ask 6 questions aloud using: 'Who is...?', 'Where is...?', 'How are you...?', 'Why is he...?'."
+              </div>
+            </div>
+          </div>
+
+          <div class="plan-step">
+            <div class="step-num">Day 6</div>
+            <div class="step-details">
+              <h4>Speed Transformations & Four-Way Drilling</h4>
+              <p>Take one base idea (e.g. "She is happy") and speak all 4 forms aloud back-to-back: Positive &rarr; Negative &rarr; Yes/No &rarr; Wh- Question.</p>
+            </div>
+          </div>
+
+          <div class="plan-step">
+            <div class="step-num">Day 7</div>
+            <div class="step-details">
+              <h4>Final Assessment & 10/10 Oral Challenge</h4>
+              <p>Take two consecutive 10-question sessions in this app aiming for 100% score on your first voice attempt.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="primary-btn" data-close="modal-action-plan">I'm Ready to Practice!</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. GRAMMAR RULES MODAL -->
+  <div class="modal-overlay hidden" id="modal-grammar-guide" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span class="modal-icon">📖</span>
+          <div>
+            <h3>The 4 Sentence Types with 'Be' as Main Verb</h3>
+            <p class="modal-subtitle">Am, Is, Are (Present) &bull; Was, Were (Past)</p>
+          </div>
+        </div>
+        <button class="modal-close" data-close="modal-grammar-guide">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="rules-grid">
+          <!-- Type 1 -->
+          <div class="rule-box">
+            <div class="rule-badge type-1">1. Positive Statement</div>
+            <p class="rule-formula"><strong>Formula:</strong> [Subject] + [Be-verb] + [Complement]</p>
+            <ul class="rule-examples">
+              <li>I <strong>am</strong> very rich.</li>
+              <li>He <strong>is</strong> a doctor.</li>
+              <li>She <strong>is</strong> at the hospital.</li>
+              <li>They <strong>are</strong> very kind.</li>
+              <li>It <strong>was</strong> a sunny morning.</li>
+              <li>There <strong>is</strong> a snake in the class.</li>
+            </ul>
+          </div>
+
+          <!-- Type 2 -->
+          <div class="rule-box">
+            <div class="rule-badge type-2">2. Negative Statement</div>
+            <p class="rule-formula"><strong>Formula:</strong> [Subject] + [Be-verb] + <strong>not</strong> + [Complement]</p>
+            <ul class="rule-examples">
+              <li>He is <strong>not</strong> a doctor. (He <strong>isn't</strong> a doctor.)</li>
+              <li>I am <strong>not</strong> tired. (I'm <strong>not</strong> tired.)</li>
+              <li>They are <strong>not</strong> rude. (They <strong>aren't</strong> rude.)</li>
+              <li>She was <strong>not</strong> at home. (She <strong>wasn't</strong> at home.)</li>
+              <li>We were <strong>not</strong> late. (We <strong>weren't</strong> late.)</li>
+            </ul>
+          </div>
+
+          <!-- Type 3 -->
+          <div class="rule-box">
+            <div class="rule-badge type-3">3. Yes / No Question</div>
+            <p class="rule-formula"><strong>Formula:</strong> [Be-verb] + [Subject] + [Complement] + <strong>?</strong></p>
+            <ul class="rule-examples">
+              <li><strong>Is</strong> he a doctor?</li>
+              <li><strong>Are</strong> you 10 years old?</li>
+              <li><strong>Are</strong> they Indians?</li>
+              <li><strong>Was</strong> she at the hospital?</li>
+              <li><strong>Were</strong> you in the room?</li>
+              <li><strong>Is</strong> there a snake in the class?</li>
+            </ul>
+          </div>
+
+          <!-- Type 4 -->
+          <div class="rule-box">
+            <div class="rule-badge type-4">4. Wh- Question</div>
+            <p class="rule-formula"><strong>Formula:</strong> [Wh-word] + [Be-verb] + [Subject] + ... + <strong>?</strong></p>
+            <ul class="rule-examples">
+              <li><strong>Who</strong> is he? <em>(Inquiring about identity)</em></li>
+              <li><strong>What</strong> is this? <em>(Inquiring about object)</em></li>
+              <li><strong>Where</strong> is he? <em>(Inquiring about location)</em></li>
+              <li><strong>Why</strong> is he here? <em>(Inquiring about reason)</em></li>
+              <li><strong>How</strong> is he today? <em>(Inquiring about condition/mood)</em></li>
+              <li><strong>When</strong> was he here? <em>(Inquiring about time)</em></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="subject-verb-chart">
+          <h4>Subject & Be-Verb Agreement Matrix</h4>
+          <div class="table-mini-wrap">
+            <table class="matrix-table">
+              <thead>
+                <tr>
+                  <th>Subject</th>
+                  <th>Present Be-Form</th>
+                  <th>Past Be-Form</th>
+                  <th>Negative Present</th>
+                  <th>Negative Past</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>I</strong></td>
+                  <td>am</td>
+                  <td>was</td>
+                  <td>am not / I'm not</td>
+                  <td>was not / wasn't</td>
+                </tr>
+                <tr>
+                  <td><strong>He / She / It / Singular Noun</strong></td>
+                  <td>is</td>
+                  <td>was</td>
+                  <td>is not / isn't</td>
+                  <td>was not / wasn't</td>
+                </tr>
+                <tr>
+                  <td><strong>We / You / They / Plural Nouns</strong></td>
+                  <td>are</td>
+                  <td>were</td>
+                  <td>are not / aren't</td>
+                  <td>were not / weren't</td>
+                </tr>
+                <tr>
+                  <td><strong>There (Singular / Plural)</strong></td>
+                  <td>there is / are</td>
+                  <td>there was / were</td>
+                  <td>there is/are not</td>
+                  <td>there was/were not</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="primary-btn" data-close="modal-grammar-guide">Got It, Let's Practice</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. WORD BANK EXPLORER MODAL -->
+  <div class="modal-overlay hidden" id="modal-word-bank" role="dialog" aria-modal="true">
+    <div class="modal-card wide">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span class="modal-icon">📚</span>
+          <div>
+            <h3>Your Integrated Word Bank</h3>
+            <p class="modal-subtitle">All categories provided for Be-Form sentence construction</p>
+          </div>
+        </div>
+        <button class="modal-close" data-close="modal-word-bank">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="wordbank-tabs">
+          <button class="bank-tab active" data-tab="family">👨‍👩‍👧 Family & Relations</button>
+          <button class="bank-tab" data-tab="jobs">💼 Jobs & Professions</button>
+          <button class="bank-tab" data-tab="adjectives">🎨 Adjectives & Build</button>
+          <button class="bank-tab" data-tab="feelings">💛 Feelings & Moods</button>
+          <button class="bank-tab" data-tab="personality">🌟 Personality</button>
+          <button class="bank-tab" data-tab="weather">🌤️ Weather & Time</button>
+        </div>
+
+        <div class="bank-tab-content" id="bank-tab-content">
+          <!-- Dynamic words chips -->
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="primary-btn" data-close="modal-word-bank">Close Word Bank</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. JSON DATA EXPLORER MODAL (ZERO DATABASE ARCHITECTURE) -->
+  <div class="modal-overlay hidden" id="modal-json-data" role="dialog" aria-modal="true">
+    <div class="modal-card wide">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span class="modal-icon">📁</span>
+          <div>
+            <h3>JSON Data Repository (Zero Database)</h3>
+            <p class="modal-subtitle">All application data and prompts are stored in standalone JSON files</p>
+          </div>
+        </div>
+        <button class="modal-close" data-close="modal-json-data">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p style="margin-bottom: 1rem; font-size: 0.88rem; color: #475569;">
+          This application operates completely client-side without any backend database. All data, prompts, questions, and word banks reside in clean, inspectable JSON files in the <code>data/</code> folder:
+        </p>
+
+        <div class="wordbank-tabs">
+          <button class="json-tab active" data-json="action_plan">📋 data/action_plan.json (With Prompts)</button>
+          <button class="json-tab" data-json="questions">❓ data/questions.json</button>
+          <button class="json-tab" data-json="word_bank">📚 data/word_bank.json</button>
+          <button class="json-tab" data-json="grammar_rules">📖 data/grammar_rules.json</button>
+        </div>
+
+        <div class="json-viewer-container" style="position: relative;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+            <span id="json-file-name" style="font-size: 0.82rem; font-weight: 700; color: #4338ca;">File: data/action_plan.json</span>
+            <button id="btn-copy-json" class="action-btn" style="padding: 0.25rem 0.65rem; font-size: 0.75rem;">📋 Copy JSON</button>
+          </div>
+          <pre id="json-code-display" style="background: #0f172a; color: #f8fafc; padding: 1rem; border-radius: 8px; font-family: 'Consolas', 'Monaco', monospace; font-size: 0.8rem; max-height: 380px; overflow-y: auto; white-space: pre-wrap; word-break: break-word;"></pre>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="primary-btn" data-close="modal-json-data">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confetti Canvas for Celebrating Correct Voice Answers -->
+  <canvas id="confetti-canvas" class="confetti-canvas"></canvas>
+
+  <script src="app.js"></script>
+</body>
+</html>
